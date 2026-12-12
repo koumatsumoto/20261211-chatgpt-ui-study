@@ -9,6 +9,7 @@
 | [エージェント業務の流れと画面設計](docs/agent-workflow.md) | 着手、依頼、実行中の判断、承認、検収、再開の各段階と、UIが助ける判断。 |
 | [現行アプリの設計と情報設計](docs/desktop-design-system.md) | 公開デモで見た画面構造、情報の層、配色、部品の役割、場面ごとの判断。 |
 | [Windows配布版の機能と部品](docs/windows-component-structure.md) | 外枠、サイドバー、検索・設定、本文、入力部品が表示面や状態でどう切り替わるか。 |
+| [Windows版スタイル仕様・詳細](docs/windows-style-reference.md) | Astra Ultra 6並列の調査。6領域の寸法・状態・適用条件と業務アプリへの示唆。 |
 | [Windows配布版のスタイル定義](docs/visual-tokens.md) | 文字、列幅、余白、角丸、配色、入力欄、状態の定義と、次に計測する項目。 |
 | [Windows版の本文組版と描画](docs/windows-typography.md) | 実機と配布スタイルの確認、文字と描画の切り分け、.NET 11 WPF標準だけで試す参考設定。 |
 
