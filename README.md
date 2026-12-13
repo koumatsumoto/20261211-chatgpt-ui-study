@@ -29,6 +29,8 @@ ChatGPT、Work、Codexを含むWindowsデスクトップ版を題材に、**AI�
 
 - [Cosenseの情報設計から考える「知識」タブ](docs/cosense-knowledge-architecture.md)：具体例でリンクの意味を説明し、一般化した画面案と検証条件を示す。
 
+- [個人向け「知識」タブの構想](docs/personal-knowledge-tab-concept.md)：左ナビと右ペインを保ち、分類なしで書き始め、本文から一操作で用語をつなぐ設計。
+
 ## 根拠と確認範囲
 
 - **Windows実機・実画面**：描画基盤、観測したウィンドウのDPI、ダークテーマのDot会話1画面。画像上の物理ピクセルはCSS pxやWPFのDIPと区別する。
