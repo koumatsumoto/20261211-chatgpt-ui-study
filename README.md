@@ -27,6 +27,8 @@ ChatGPT、Work、Codexを含むWindowsデスクトップ版を題材に、**AI�
 
 - [Cosenseはなぜこの形になったか](docs/cosense-design-history.md)：Gyazzの実践、作り手の判断、共同編集とカードUIの成立を一次資料からたどる。
 
+- [Cosenseの情報設計から考える「知識」タブ](docs/cosense-knowledge-architecture.md)：具体例でリンクの意味を説明し、一般化した画面案と検証条件を示す。
+
 ## 根拠と確認範囲
 
 - **Windows実機・実画面**：描画基盤、観測したウィンドウのDPI、ダークテーマのDot会話1画面。画像上の物理ピクセルはCSS pxやWPFのDIPと区別する。
