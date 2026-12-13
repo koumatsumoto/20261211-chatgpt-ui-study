@@ -21,6 +21,10 @@ ChatGPT、Work、Codexを含むWindowsデスクトップ版を題材に、**AI�
 | 配布物の定義と、実画面で観察した寸法・配置の違い | [スタイル定義とWindows実画面](docs/visual-tokens.md) |
 | WPF標準で最初に試す値と、比較の手順 | [日本語の組版と描画](docs/windows-typography.md) |
 
+## 実装を始める人へ
+
+[知識タブの実装仕様](docs/personal-knowledge-tab-concept.md)が、個人用Windowsアプリの知識タブ初版の正本。**画面・データの約束 → 操作の流れ → 受入例**の順に読む。これ以外の文書は比較研究と設計の根拠で、初版の追加要件にはしない。
+
 ## 比較研究
 
 - [Scrapbox（現 Cosense）の知識UIと情報設計](docs/cosense-knowledge-ui.md)：短い記録を、入力時のリンクとページ下の関連カードで見つけ直せるようにする設計。
@@ -29,7 +33,6 @@ ChatGPT、Work、Codexを含むWindowsデスクトップ版を題材に、**AI�
 
 - [Cosenseの情報設計から考える「知識」タブ](docs/cosense-knowledge-architecture.md)：具体例でリンクの意味を説明し、一般化した画面案と検証条件を示す。
 
-- [個人向け「知識」タブの構想](docs/personal-knowledge-tab-concept.md)：左ナビと右ペインを保ち、分類なしで書き始め、本文から一操作で用語をつなぐ設計。
 
 ## 根拠と確認範囲
 
