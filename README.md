@@ -21,6 +21,10 @@ ChatGPT、Work、Codexを含むWindowsデスクトップ版を題材に、**AI�
 | 配布物の定義と、実画面で観察した寸法・配置の違い | [スタイル定義とWindows実画面](docs/visual-tokens.md) |
 | WPF標準で最初に試す値と、比較の手順 | [日本語の組版と描画](docs/windows-typography.md) |
 
+## 比較研究
+
+- [Scrapbox（現 Cosense）の知識UIと情報設計](docs/cosense-knowledge-ui.md)：短い記録を、入力時のリンクとページ下の関連カードで見つけ直せるようにする設計。
+
 ## 根拠と確認範囲
 
 - **Windows実機・実画面**：描画基盤、観測したウィンドウのDPI、ダークテーマのDot会話1画面。画像上の物理ピクセルはCSS pxやWPFのDIPと区別する。
