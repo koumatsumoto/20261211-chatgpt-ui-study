@@ -4,6 +4,8 @@
 
 作り手と成立の経緯は[Cosenseはなぜこの形になったか](cosense-design-history.md)を参照。
 
+保存・探索の仕組みと画面設計への応用は[Cosenseの情報設計から考える「知識」タブ](cosense-knowledge-architecture.md)を参照。
+
 ## 要点：書くときの小さな手間を、後で探せる構造に変える
 
 Cosenseでは、保存先や分類を選んでから書き始める必要がない。短く書き、関係のある語だけをリンクにすると、後から別のページを起点に同じ知識へ戻れる。重要なのは「フォルダがない」ことより、**書く・つなぐ・見つけるを同じリンクの仕組みで支えている**ことだ。[開発者の初期解説](https://gihyo.jp/dev/serial/01/masui-columbus/0016) · [公式機能一覧](https://cosen.se/features?lang=ja)
