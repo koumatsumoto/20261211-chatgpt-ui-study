@@ -25,6 +25,8 @@ ChatGPT、Work、Codexを含むWindowsデスクトップ版を題材に、**AI�
 
 - [Scrapbox（現 Cosense）の知識UIと情報設計](docs/cosense-knowledge-ui.md)：短い記録を、入力時のリンクとページ下の関連カードで見つけ直せるようにする設計。
 
+- [Cosenseはなぜこの形になったか](docs/cosense-design-history.md)：Gyazzの実践、作り手の判断、共同編集とカードUIの成立を一次資料からたどる。
+
 ## 根拠と確認範囲
 
 - **Windows実機・実画面**：描画基盤、観測したウィンドウのDPI、ダークテーマのDot会話1画面。画像上の物理ピクセルはCSS pxやWPFのDIPと区別する。
